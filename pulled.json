@@ -1,7 +1,2508 @@
 {
-  "checked_at": "2026-12-01T11:10:47+00:00",
+  "checked_at": "2026-12-02T09:10:09+00:00",
   "source_url": "https://loyalty-award-api.myvip.co/api/proxy/rewards/section/destination/8",
   "rewards": [
+    {
+      "AwardID": 11238,
+      "OfferID": 41988,
+      "Partner": "Norwegian Cruise Line",
+      "Reward title": "Comp 3-5 Day NCL Cruise",
+      "RewardPageTitle": "3-5-Day Cruise to The Bahamas from Miami, FL",
+      "Port": "Various Ports",
+      "Points": 500000,
+      "PointHistory": [
+        {
+          "observed_at": "2026-10-16T21:41:21+00:00",
+          "value": 500000
+        },
+        {
+          "observed_at": "2026-11-27T12:04:34+00:00",
+          "value": 250000
+        },
+        {
+          "observed_at": "2026-11-30T08:58:38+00:00",
+          "value": 500000
+        }
+      ],
+      "FirstObserved": "2026-10-16T21:41:21+00:00",
+      "Quantity": 97,
+      "HighestQuantityObserved": 100,
+      "SnipeText": "NEW REWARD!",
+      "SnipeCategory": "Custom",
+      "StrikeOutPrice": null,
+      "ExpireTime": "2027-01-01T04:00:00+00:00",
+      "DeparturePorts": null,
+      "Sailings": null,
+      "Ships": null,
+      "IsPremium": false,
+      "RewardURL": null,
+      "ImageURL": "https://pscdn-a.akamaihd.net:443/rewards/media/Images/11238Images_cropped_1.png",
+      "RewardDescription": "Make Your Escape to The Bahamas! Leave from Miami aboard Norwegian Joy and spend your days surrounded by sunshine, turquoise waters and the laid-back beauty of The Bahamas. Enjoy a complimentary 3-5-day cruise on select sailings from January 4 through April 9, 2027.\n\nDiscover island destinations where you can spend your days exploring, relaxing on the beach or getting out on the water. Whether you’re looking for adventure or simply want to slow down and enjoy the scenery, there’s no shortage of ways to make your time in The Bahamas your own.\n\nFrom Miami to the islands, Norwegian Joy is ready to turn your winter getaway into a tropical escape.",
+      "RewardUseByText": "This reward must be redeemed by 1/1/2027 4:00:00 AM (UTC).",
+      "RewardPageLimitText": "NCL 701PY00001kBh9w rewards are limited to 1 purchases in a 90 day period. Limit one cruise award per player, per sailing.",
+      "RewardTermsText": "Limited to one Norwegian Cruise Line in-app reward purchase every 90 days. Reservations must be made by December 31, 2026. Offer only valid on select 3-5-day sailings from Miami, FL to The Bahamas on Norwegian Joy. Sail from January 4, 2027, to April 9, 2027. This reward is non-refundable after purchased in the rewards store. Complimentary cruise fare is reserved for the player who has claimed this offer (referred to as the 'Cruise Coupon Holder') and the second guest of the stateroom. It is applicable for a single discount per cruise reservation and is restricted to redemption by the individual specifically named ('Cruise Coupon Holder') on the coupon. It is applicable solely to new bookings and cannot be applied to existing reservations. This complimentary cruise fare is exclusively applicable towards the voyage fare and cannot be used towards gratuities, taxes or fees. Please note there could be up to a 72-hour delay for the application of the complimentary cruise fare towards your reservation, and once funds are applied an updated confirmation will be sent out. Complimentary cruise fare is specified in USD and cannot be exchanged for any other currency when making a reservation with Norwegian Cruise Line. The Cruise Coupon Holder must be present onboard for the sailing. If the Cruise Coupon Holder is not onboard the sailing, Norwegian will charge the full cruise fare at the current rates for the individual guest who boarded. Complimentary cruise fare may not be used for payment of any other services or products offered by Norwegian or any other fees, charges or expenses incurred by the Passengers including, without limitation, airfare, ground transportation, fuel supplement fees, land programs, administration fees, travel insurance, gratuities, amenities, goods & services available for purchase onboard Norwegian ships. Complimentary cruise fare is valid only with a reservation made through Norwegian's Casino Reservation Centers. Reservation is subject to stateroom availability and cannot be combined with any other offer. Complimentary cruise fare may be used in conjunction with the payment for a higher category stateroom, subject to availability, and the payment of additional charges, which apply. Third and fourth passenger accommodations may be provided, subject to availability, at an additional charge based on Norwegian's prevailing rates. Promotional amenities are determined based on the stateroom offered not on the purchased upgrade. This complimentary cruise fare may not be sold, assigned or transferred, is non-refundable and may not be redeemed for cash. Offer may not be combined with existing group block rates, or any other offer or event. Additional onboard charges may apply. Norwegian reserves the right to modify the terms and conditions at any time. For the full terms and conditions of this offer, visit our website at ncl.com/onboard/casino/terms. We will need some information about you so we can facilitate your redemption. After you have clicked on “Confirm” to purchase, you will be presented with some fields to complete: name, email, address, phone number. By clicking on “Confirm” below, you are consenting to PLAYSTUDIOS collecting this information and sending it too Norwegian. Norwegian will use this information primarily to facilitate the redemption of your reward. Norwegian may use it to contact you about other goods or services that they provide. Norwegian’s use of your information will be subject to its privacy policy. Go to ncl.com for further information. Norwegian Cruise Line Casino Management reserves all rights to change or cancel this promotion without notice. Our use of the information will be subject to our privacy policy, which you can find here: https://www.playstudios.com/privacy-policy/\n\nYou must use your legal name on your ID.\nYou must be 21 years or over to participate.\nThis Reward is limited to 1 per myVIP player.\nPurchase & Usage Limitations: Only ONE (1) myVIP account associated with each natural person will be valid for myVIP rewards. Additional myVIP accounts associated with any natural person will not be valid for Rewards. Loyalty points or Rewards purchased on these additional accounts are not eligible for use or redemption.\n\nPurchased awards are cancellable prior to redemption for the loyalty point cost through the redemption period indicated or through the last date of availability / expiration date indicated on the award, whichever comes first (unless otherwise stated in the terms). After an award has been redeemed by contacting the award issuer and making a reservation, no loyalty point refunds will be provided. Award or Loyalty Points have no cash value and are non-transferable. Terms and Conditions subject to change without notice. If there are more specific Terms and Conditions regarding refunds for a particular award, those Terms and Conditions will prevail.",
+      "RewardTermsExtractedAt": "2026-12-01T11:10:47+00:00",
+      "ArushaNotes": null,
+      "PointHistoryNote": null,
+      "ChangeHistory": [
+        {
+          "observed_at": "2026-10-16T23:59:47+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-16T21:41:21+00:00",
+              "to": "2026-10-16T23:59:47+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-16T23:59:47+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-16T21:41:21+00:00",
+              "to": "2026-10-16T23:59:47+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-17T04:17:43+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-16T23:59:47+00:00",
+              "to": "2026-10-17T04:17:43+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-17T08:40:37+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-17T04:17:43+00:00",
+              "to": "2026-10-17T08:40:37+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-17T12:30:15+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-17T08:40:37+00:00",
+              "to": "2026-10-17T12:30:15+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-17T15:55:20+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-17T12:30:15+00:00",
+              "to": "2026-10-17T15:55:20+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-17T18:26:36+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-17T15:55:20+00:00",
+              "to": "2026-10-17T18:26:36+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-17T20:55:55+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-17T18:26:36+00:00",
+              "to": "2026-10-17T20:55:55+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-17T23:05:03+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-17T20:55:55+00:00",
+              "to": "2026-10-17T23:05:03+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-18T01:00:17+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-17T23:05:03+00:00",
+              "to": "2026-10-18T01:00:17+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-18T05:50:20+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-18T01:00:17+00:00",
+              "to": "2026-10-18T05:50:20+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-18T10:09:57+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-18T05:50:20+00:00",
+              "to": "2026-10-18T10:09:57+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-18T14:04:15+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-18T10:09:57+00:00",
+              "to": "2026-10-18T14:04:15+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-18T17:19:47+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-18T14:04:15+00:00",
+              "to": "2026-10-18T17:19:47+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-18T19:31:03+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-18T17:19:47+00:00",
+              "to": "2026-10-18T19:31:03+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-18T21:51:00+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-18T19:31:03+00:00",
+              "to": "2026-10-18T21:51:00+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-18T23:51:35+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-18T21:51:00+00:00",
+              "to": "2026-10-18T23:51:35+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-19T03:00:32+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-18T23:51:35+00:00",
+              "to": "2026-10-19T03:00:32+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-19T08:45:48+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-19T03:00:32+00:00",
+              "to": "2026-10-19T08:45:48+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-19T15:55:05+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-19T08:45:48+00:00",
+              "to": "2026-10-19T15:55:05+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-19T21:01:20+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 97
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-19T15:55:05+00:00",
+              "to": "2026-10-19T21:01:20+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-20T00:17:34+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 97,
+              "to": 95
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-19T21:01:20+00:00",
+              "to": "2026-10-20T00:17:34+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-20T05:02:22+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-20T00:17:34+00:00",
+              "to": "2026-10-20T05:02:22+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-20T09:58:59+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 95,
+              "to": 94
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-20T05:02:22+00:00",
+              "to": "2026-10-20T09:58:59+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-20T15:01:01+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 94,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-20T09:58:59+00:00",
+              "to": "2026-10-20T15:01:01+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-20T19:11:12+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-20T15:01:01+00:00",
+              "to": "2026-10-20T19:11:12+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-20T22:26:19+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-20T19:11:12+00:00",
+              "to": "2026-10-20T22:26:19+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-21T00:53:54+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-20T22:26:19+00:00",
+              "to": "2026-10-21T00:53:54+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-21T05:59:16+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-21T00:53:54+00:00",
+              "to": "2026-10-21T05:59:16+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-21T11:41:03+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 98
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-21T05:59:16+00:00",
+              "to": "2026-10-21T11:41:03+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-21T16:09:05+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-21T11:41:03+00:00",
+              "to": "2026-10-21T16:09:05+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-21T20:15:22+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-21T16:09:05+00:00",
+              "to": "2026-10-21T20:15:22+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-21T23:28:22+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 98,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-21T20:15:22+00:00",
+              "to": "2026-10-21T23:28:22+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-22T01:49:31+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-21T23:28:22+00:00",
+              "to": "2026-10-22T01:49:31+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-22T06:48:22+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 97
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-22T01:49:31+00:00",
+              "to": "2026-10-22T06:48:22+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-22T12:33:28+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-22T06:48:22+00:00",
+              "to": "2026-10-22T12:33:28+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-22T17:37:34+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 97,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-22T12:33:28+00:00",
+              "to": "2026-10-22T17:37:34+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-22T20:49:34+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-22T17:37:34+00:00",
+              "to": "2026-10-22T20:49:34+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-22T23:46:37+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-22T20:49:34+00:00",
+              "to": "2026-10-22T23:46:37+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-23T02:03:17+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-22T23:46:37+00:00",
+              "to": "2026-10-23T02:03:17+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-23T07:24:47+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-23T02:03:17+00:00",
+              "to": "2026-10-23T07:24:47+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-23T12:51:40+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-23T07:24:47+00:00",
+              "to": "2026-10-23T12:51:40+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-23T17:40:30+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-23T12:51:40+00:00",
+              "to": "2026-10-23T17:40:30+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-23T20:41:06+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-23T17:40:30+00:00",
+              "to": "2026-10-23T20:41:06+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-23T23:35:46+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-23T20:41:06+00:00",
+              "to": "2026-10-23T23:35:46+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-24T01:58:42+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-23T23:35:46+00:00",
+              "to": "2026-10-24T01:58:42+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-24T07:14:35+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-24T01:58:42+00:00",
+              "to": "2026-10-24T07:14:35+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-24T12:06:24+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-24T07:14:35+00:00",
+              "to": "2026-10-24T12:06:24+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-24T15:55:43+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-24T12:06:24+00:00",
+              "to": "2026-10-24T15:55:43+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-24T18:45:53+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-24T15:55:43+00:00",
+              "to": "2026-10-24T18:45:53+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-24T21:16:23+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-24T18:45:53+00:00",
+              "to": "2026-10-24T21:16:23+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-24T23:25:47+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-24T21:16:23+00:00",
+              "to": "2026-10-24T23:25:47+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-25T01:36:10+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-24T23:25:47+00:00",
+              "to": "2026-10-25T01:36:10+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-25T06:52:32+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-25T01:36:10+00:00",
+              "to": "2026-10-25T06:52:32+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-25T12:20:54+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-25T06:52:32+00:00",
+              "to": "2026-10-25T12:20:54+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-25T16:39:14+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-25T12:20:54+00:00",
+              "to": "2026-10-25T16:39:14+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-25T19:21:25+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 97
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-25T16:39:14+00:00",
+              "to": "2026-10-25T19:21:25+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-25T21:58:31+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-25T19:21:25+00:00",
+              "to": "2026-10-25T21:58:31+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-26T00:16:28+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-25T21:58:31+00:00",
+              "to": "2026-10-26T00:16:28+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-26T05:01:40+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 97,
+              "to": 96
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-26T00:16:28+00:00",
+              "to": "2026-10-26T05:01:40+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-26T11:01:17+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 96,
+              "to": 95
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-26T05:01:40+00:00",
+              "to": "2026-10-26T11:01:17+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-26T17:19:03+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 95,
+              "to": 98
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-26T11:01:17+00:00",
+              "to": "2026-10-26T17:19:03+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-26T21:43:35+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 98,
+              "to": 97
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-26T17:19:03+00:00",
+              "to": "2026-10-26T21:43:35+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-27T00:56:50+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-26T21:43:35+00:00",
+              "to": "2026-10-27T00:56:50+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-27T06:13:53+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 97,
+              "to": 95
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-27T00:56:50+00:00",
+              "to": "2026-10-27T06:13:53+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-27T12:29:01+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 95,
+              "to": 94
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-27T06:13:53+00:00",
+              "to": "2026-10-27T12:29:01+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-27T18:15:24+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-27T12:29:01+00:00",
+              "to": "2026-10-27T18:15:24+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-27T22:26:43+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 94,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-27T18:15:24+00:00",
+              "to": "2026-10-27T22:26:43+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-28T01:40:41+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 98
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-27T22:26:43+00:00",
+              "to": "2026-10-28T01:40:41+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-28T07:34:08+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-28T01:40:41+00:00",
+              "to": "2026-10-28T07:34:08+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-28T14:29:39+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-28T07:34:08+00:00",
+              "to": "2026-10-28T14:29:39+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-28T19:51:47+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 98,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-28T14:29:39+00:00",
+              "to": "2026-10-28T19:51:47+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-28T23:50:45+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 98
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-28T19:51:47+00:00",
+              "to": "2026-10-28T23:50:45+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-29T03:50:46+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 98,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-28T23:50:45+00:00",
+              "to": "2026-10-29T03:50:46+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-29T10:39:14+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 98
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-29T03:50:46+00:00",
+              "to": "2026-10-29T10:39:14+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-29T17:07:32+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-29T10:39:14+00:00",
+              "to": "2026-10-29T17:07:32+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-29T21:49:15+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 98,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-29T17:07:32+00:00",
+              "to": "2026-10-29T21:49:15+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-30T01:25:19+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-29T21:49:15+00:00",
+              "to": "2026-10-30T01:25:19+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-30T07:42:55+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 98
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-30T01:25:19+00:00",
+              "to": "2026-10-30T07:42:55+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-30T14:36:38+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 98,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-30T07:42:55+00:00",
+              "to": "2026-10-30T14:36:38+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-30T19:43:11+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-30T14:36:38+00:00",
+              "to": "2026-10-30T19:43:11+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-30T23:18:52+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-30T19:43:11+00:00",
+              "to": "2026-10-30T23:18:52+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-31T02:33:21+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-30T23:18:52+00:00",
+              "to": "2026-10-31T02:33:21+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-31T08:51:23+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-31T02:33:21+00:00",
+              "to": "2026-10-31T08:51:23+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-31T14:58:02+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-31T08:51:23+00:00",
+              "to": "2026-10-31T14:58:02+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-31T19:15:51+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-31T14:58:02+00:00",
+              "to": "2026-10-31T19:15:51+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-31T22:37:25+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-31T19:15:51+00:00",
+              "to": "2026-10-31T22:37:25+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-01T01:29:00+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-31T22:37:25+00:00",
+              "to": "2026-11-01T01:29:00+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-01T08:07:05+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-01T01:29:00+00:00",
+              "to": "2026-11-01T08:07:05+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-01T15:06:05+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-01T08:07:05+00:00",
+              "to": "2026-11-01T15:06:05+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-01T19:38:36+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-01T15:06:05+00:00",
+              "to": "2026-11-01T19:38:36+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-01T23:09:23+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-01T19:38:36+00:00",
+              "to": "2026-11-01T23:09:23+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-02T02:37:52+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-01T23:09:23+00:00",
+              "to": "2026-11-02T02:37:52+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-02T09:58:43+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 98
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-02T02:37:52+00:00",
+              "to": "2026-11-02T09:58:43+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-02T20:19:08+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 98,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-02T09:58:43+00:00",
+              "to": "2026-11-02T20:19:08+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-03T02:29:35+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-02T20:19:08+00:00",
+              "to": "2026-11-03T02:29:35+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-03T10:02:00+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-03T02:29:35+00:00",
+              "to": "2026-11-03T10:02:00+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-03T17:48:14+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-03T10:02:00+00:00",
+              "to": "2026-11-03T17:48:14+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-03T22:36:12+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-03T17:48:14+00:00",
+              "to": "2026-11-03T22:36:12+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-04T02:42:44+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-03T22:36:12+00:00",
+              "to": "2026-11-04T02:42:44+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-04T09:59:17+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 97
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-04T02:42:44+00:00",
+              "to": "2026-11-04T09:59:17+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-04T17:58:28+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 97,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-04T09:59:17+00:00",
+              "to": "2026-11-04T17:58:28+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-04T23:37:02+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-04T17:58:28+00:00",
+              "to": "2026-11-04T23:37:02+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-05T03:44:48+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 98
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-04T23:37:02+00:00",
+              "to": "2026-11-05T03:44:48+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-05T11:40:05+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-05T03:44:48+00:00",
+              "to": "2026-11-05T11:40:05+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-05T19:05:47+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-05T11:40:05+00:00",
+              "to": "2026-11-05T19:05:47+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-06T00:11:45+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 98,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-05T19:05:47+00:00",
+              "to": "2026-11-06T00:11:45+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-06T07:03:37+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-06T00:11:45+00:00",
+              "to": "2026-11-06T07:03:37+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-06T14:58:28+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-06T07:03:37+00:00",
+              "to": "2026-11-06T14:58:28+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-06T20:51:38+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 98
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-06T14:58:28+00:00",
+              "to": "2026-11-06T20:51:38+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-07T00:35:11+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 98,
+              "to": 97
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-06T20:51:38+00:00",
+              "to": "2026-11-07T00:35:11+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-07T06:35:41+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 97,
+              "to": 95
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-07T00:35:11+00:00",
+              "to": "2026-11-07T06:35:41+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-07T13:33:05+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-07T06:35:41+00:00",
+              "to": "2026-11-07T13:33:05+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-07T18:17:14+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-07T13:33:05+00:00",
+              "to": "2026-11-07T18:17:14+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-07T22:04:09+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 95,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-07T18:17:14+00:00",
+              "to": "2026-11-07T22:04:09+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-08T01:24:01+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-07T22:04:09+00:00",
+              "to": "2026-11-08T01:24:01+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-08T07:56:34+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-08T01:24:01+00:00",
+              "to": "2026-11-08T07:56:34+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-08T15:06:05+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-08T07:56:34+00:00",
+              "to": "2026-11-08T15:06:05+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-08T19:40:05+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-08T15:06:05+00:00",
+              "to": "2026-11-08T19:40:05+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-08T23:13:19+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-08T19:40:05+00:00",
+              "to": "2026-11-08T23:13:19+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-09T02:46:10+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-08T23:13:19+00:00",
+              "to": "2026-11-09T02:46:10+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-09T10:27:24+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 98
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-09T02:46:10+00:00",
+              "to": "2026-11-09T10:27:24+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-09T21:03:23+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 98,
+              "to": 97
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-09T10:27:24+00:00",
+              "to": "2026-11-09T21:03:23+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-10T03:30:10+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 97,
+              "to": 98
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-09T21:03:23+00:00",
+              "to": "2026-11-10T03:30:10+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-10T11:44:10+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 98,
+              "to": 97
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-10T03:30:10+00:00",
+              "to": "2026-11-10T11:44:10+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-10T18:55:54+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 97,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-10T11:44:10+00:00",
+              "to": "2026-11-10T18:55:54+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-11T00:00:05+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-10T18:55:54+00:00",
+              "to": "2026-11-11T00:00:05+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-11T06:02:17+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-11T00:00:05+00:00",
+              "to": "2026-11-11T06:02:17+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-11T14:09:28+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 98
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-11T06:02:17+00:00",
+              "to": "2026-11-11T14:09:28+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-11T21:28:25+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 98,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-11T14:09:28+00:00",
+              "to": "2026-11-11T21:28:25+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-12T02:29:53+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 98
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-11T21:28:25+00:00",
+              "to": "2026-11-12T02:29:53+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-12T10:15:35+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-12T02:29:53+00:00",
+              "to": "2026-11-12T10:15:35+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-12T18:26:57+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 98,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-12T10:15:35+00:00",
+              "to": "2026-11-12T18:26:57+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-12T23:51:57+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-12T18:26:57+00:00",
+              "to": "2026-11-12T23:51:57+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-13T04:56:34+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-12T23:51:57+00:00",
+              "to": "2026-11-13T04:56:34+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-13T13:02:07+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-13T04:56:34+00:00",
+              "to": "2026-11-13T13:02:07+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-13T20:28:01+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-13T13:02:07+00:00",
+              "to": "2026-11-13T20:28:01+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-14T01:00:43+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-13T20:28:01+00:00",
+              "to": "2026-11-14T01:00:43+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-14T07:34:00+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 98
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-14T01:00:43+00:00",
+              "to": "2026-11-14T07:34:00+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-14T14:30:17+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-14T07:34:00+00:00",
+              "to": "2026-11-14T14:30:17+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-14T19:28:06+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-14T14:30:17+00:00",
+              "to": "2026-11-14T19:28:06+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-14T23:22:04+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 98,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-14T19:28:06+00:00",
+              "to": "2026-11-14T23:22:04+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-15T02:56:47+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-14T23:22:04+00:00",
+              "to": "2026-11-15T02:56:47+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-15T10:44:09+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 98
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-15T02:56:47+00:00",
+              "to": "2026-11-15T10:44:09+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-15T17:28:04+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 98,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-15T10:44:09+00:00",
+              "to": "2026-11-15T17:28:04+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-15T22:03:39+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-15T17:28:04+00:00",
+              "to": "2026-11-15T22:03:39+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-16T01:58:40+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 98
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-15T22:03:39+00:00",
+              "to": "2026-11-16T01:58:40+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-16T09:31:55+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 98,
+              "to": 95
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-16T01:58:40+00:00",
+              "to": "2026-11-16T09:31:55+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-16T19:50:13+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-16T09:31:55+00:00",
+              "to": "2026-11-16T19:50:13+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-17T02:42:55+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 95,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-16T19:50:13+00:00",
+              "to": "2026-11-17T02:42:55+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-17T11:15:50+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 98
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-17T02:42:55+00:00",
+              "to": "2026-11-17T11:15:50+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-17T19:56:25+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 98,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-17T11:15:50+00:00",
+              "to": "2026-11-17T19:56:25+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-18T02:23:10+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-17T19:56:25+00:00",
+              "to": "2026-11-18T02:23:10+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-18T10:41:17+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-18T02:23:10+00:00",
+              "to": "2026-11-18T10:41:17+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-18T19:09:31+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-18T10:41:17+00:00",
+              "to": "2026-11-18T19:09:31+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-19T01:18:37+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-18T19:09:31+00:00",
+              "to": "2026-11-19T01:18:37+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-19T08:56:10+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-19T01:18:37+00:00",
+              "to": "2026-11-19T08:56:10+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-19T18:12:40+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-19T08:56:10+00:00",
+              "to": "2026-11-19T18:12:40+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-20T00:43:26+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-19T18:12:40+00:00",
+              "to": "2026-11-20T00:43:26+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-20T07:50:35+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 98
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-20T00:43:26+00:00",
+              "to": "2026-11-20T07:50:35+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-20T16:34:33+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-20T07:50:35+00:00",
+              "to": "2026-11-20T16:34:33+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-20T22:49:02+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 98,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-20T16:34:33+00:00",
+              "to": "2026-11-20T22:49:02+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-21T03:37:59+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-20T22:49:02+00:00",
+              "to": "2026-11-21T03:37:59+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-21T11:50:48+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-21T03:37:59+00:00",
+              "to": "2026-11-21T11:50:48+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-21T18:34:20+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-21T11:50:48+00:00",
+              "to": "2026-11-21T18:34:20+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-21T23:35:17+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-21T18:34:20+00:00",
+              "to": "2026-11-21T23:35:17+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-22T03:28:49+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-21T23:35:17+00:00",
+              "to": "2026-11-22T03:28:49+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-22T11:58:01+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-22T03:28:49+00:00",
+              "to": "2026-11-22T11:58:01+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-22T19:30:21+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-22T11:58:01+00:00",
+              "to": "2026-11-22T19:30:21+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-23T00:28:05+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-22T19:30:21+00:00",
+              "to": "2026-11-23T00:28:05+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-23T08:10:19+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 98
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-23T00:28:05+00:00",
+              "to": "2026-11-23T08:10:19+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-23T20:23:32+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 98,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-23T08:10:19+00:00",
+              "to": "2026-11-23T20:23:32+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-24T04:58:09+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 97
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-23T20:23:32+00:00",
+              "to": "2026-11-24T04:58:09+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-24T15:47:12+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-24T04:58:09+00:00",
+              "to": "2026-11-24T15:47:12+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-25T00:10:46+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 97,
+              "to": 98
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-24T15:47:12+00:00",
+              "to": "2026-11-25T00:10:46+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-25T08:53:47+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-25T00:10:46+00:00",
+              "to": "2026-11-25T08:53:47+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-25T19:10:27+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 98,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-25T08:53:47+00:00",
+              "to": "2026-11-25T19:10:27+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-26T02:18:09+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-25T19:10:27+00:00",
+              "to": "2026-11-26T02:18:09+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-26T11:09:37+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 97
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-26T02:18:09+00:00",
+              "to": "2026-11-26T11:09:37+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-26T20:19:06+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 97,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-26T11:09:37+00:00",
+              "to": "2026-11-26T20:19:06+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-27T02:59:39+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-26T20:19:06+00:00",
+              "to": "2026-11-27T02:59:39+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-27T12:04:34+00:00",
+          "changes": [
+            {
+              "field": "Points",
+              "from": 500000,
+              "to": 250000
+            },
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 94
+            },
+            {
+              "field": "StrikeOutPrice",
+              "from": null,
+              "to": 500000
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-27T02:59:39+00:00",
+              "to": "2026-11-27T12:04:34+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-27T21:09:54+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 94,
+              "to": 95
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-27T12:04:34+00:00",
+              "to": "2026-11-27T21:09:54+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-28T03:22:55+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 95,
+              "to": 89
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-27T21:09:54+00:00",
+              "to": "2026-11-28T03:22:55+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-28T12:09:03+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 89,
+              "to": 80
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-28T03:22:55+00:00",
+              "to": "2026-11-28T12:09:03+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-28T20:22:31+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 80,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-28T12:09:03+00:00",
+              "to": "2026-11-28T20:22:31+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-29T01:29:39+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 93
+            },
+            {
+              "field": "ExpireTime",
+              "from": "2026-12-31T23:01:00+00:00",
+              "to": "2027-01-01T04:00:00+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 12/31/2026 11:01:00 PM (UTC).",
+              "to": "This reward must be redeemed by 1/1/2027 4:00:00 AM (UTC)."
+            },
+            {
+              "field": "RewardTermsText",
+              "from": "Limited to one Norwegian Cruise Line in-app reward purchase every 90 days. Reservations must be made by November 30, 2026. Offer only valid on select 3-5-day sailings from Miami, FL to The Bahamas on Norwegian Joy. Sail from January 4, 2027, to April 9, 2027. This reward is non-refundable after purchased in the rewards store. Complimentary cruise fare is reserved for the player who has claimed this offer (referred to as the 'Cruise Coupon Holder') and the second guest of the stateroom. It is applicable for a single discount per cruise reservation and is restricted to redemption by the individual specifically named ('Cruise Coupon Holder') on the coupon. It is applicable solely to new bookings and cannot be applied to existing reservations. This complimentary cruise fare is exclusively applicable towards the voyage fare and cannot be used towards gratuities, taxes or fees. Please note there could be up to a 72-hour delay for the application of the complimentary cruise fare towards your reservation, and once funds are applied an updated confirmation will be sent out. Complimentary cruise fare is specified in USD and cannot be exchanged for any other currency when making a reservation with Norwegian Cruise Line. The Cruise Coupon Holder must be present onboard for the sailing. If the Cruise Coupon Holder is not onboard the sailing, Norwegian will charge the full cruise fare at the current rates for the individual guest who boarded. Complimentary cruise fare may not be used for payment of any other services or products offered by Norwegian or any other fees, charges or expenses incurred by the Passengers including, without limitation, airfare, ground transportation, fuel supplement fees, land programs, administration fees, travel insurance, gratuities, amenities, goods & services available for purchase onboard Norwegian ships. Complimentary cruise fare is valid only with a reservation made through Norwegian's Casino Reservation Centers. Reservation is subject to stateroom availability and cannot be combined with any other offer. Complimentary cruise fare may be used in conjunction with the payment for a higher category stateroom, subject to availability, and the payment of additional charges, which apply. Third and fourth passenger accommodations may be provided, subject to availability, at an additional charge based on Norwegian's prevailing rates. Promotional amenities are determined based on the stateroom offered not on the purchased upgrade. This complimentary cruise fare may not be sold, assigned or transferred, is non-refundable and may not be redeemed for cash. Offer may not be combined with existing group block rates, or any other offer or event. Additional onboard charges may apply. Norwegian reserves the right to modify the terms and conditions at any time. For the full terms and conditions of this offer, visit our website at ncl.com/onboard/casino/terms. We will need some information about you so we can facilitate your redemption. After you have clicked on “Confirm” to purchase, you will be presented with some fields to complete: name, email, address, phone number. By clicking on “Confirm” below, you are consenting to PLAYSTUDIOS collecting this information and sending it too Norwegian. Norwegian will use this information primarily to facilitate the redemption of your reward. Norwegian may use it to contact you about other goods or services that they provide. Norwegian’s use of your information will be subject to its privacy policy. Go to ncl.com for further information. Norwegian Cruise Line Casino Management reserves all rights to change or cancel this promotion without notice. Our use of the information will be subject to our privacy policy, which you can find here: https://www.playstudios.com/privacy-policy/\n\nYou must use your legal name on your ID.\nYou must be 21 years or over to participate.\nThis Reward is limited to 1 per myVIP player.\nPurchase & Usage Limitations: Only ONE (1) myVIP account associated with each natural person will be valid for myVIP rewards. Additional myVIP accounts associated with any natural person will not be valid for Rewards. Loyalty points or Rewards purchased on these additional accounts are not eligible for use or redemption.\n\nPurchased awards are cancellable prior to redemption for the loyalty point cost through the redemption period indicated or through the last date of availability / expiration date indicated on the award, whichever comes first (unless otherwise stated in the terms). After an award has been redeemed by contacting the award issuer and making a reservation, no loyalty point refunds will be provided. Award or Loyalty Points have no cash value and are non-transferable. Terms and Conditions subject to change without notice. If there are more specific Terms and Conditions regarding refunds for a particular award, those Terms and Conditions will prevail.",
+              "to": "Limited to one Norwegian Cruise Line in-app reward purchase every 90 days. Reservations must be made by December 31, 2026. Offer only valid on select 3-5-day sailings from Miami, FL to The Bahamas on Norwegian Joy. Sail from January 4, 2027, to April 9, 2027. This reward is non-refundable after purchased in the rewards store. Complimentary cruise fare is reserved for the player who has claimed this offer (referred to as the 'Cruise Coupon Holder') and the second guest of the stateroom. It is applicable for a single discount per cruise reservation and is restricted to redemption by the individual specifically named ('Cruise Coupon Holder') on the coupon. It is applicable solely to new bookings and cannot be applied to existing reservations. This complimentary cruise fare is exclusively applicable towards the voyage fare and cannot be used towards gratuities, taxes or fees. Please note there could be up to a 72-hour delay for the application of the complimentary cruise fare towards your reservation, and once funds are applied an updated confirmation will be sent out. Complimentary cruise fare is specified in USD and cannot be exchanged for any other currency when making a reservation with Norwegian Cruise Line. The Cruise Coupon Holder must be present onboard for the sailing. If the Cruise Coupon Holder is not onboard the sailing, Norwegian will charge the full cruise fare at the current rates for the individual guest who boarded. Complimentary cruise fare may not be used for payment of any other services or products offered by Norwegian or any other fees, charges or expenses incurred by the Passengers including, without limitation, airfare, ground transportation, fuel supplement fees, land programs, administration fees, travel insurance, gratuities, amenities, goods & services available for purchase onboard Norwegian ships. Complimentary cruise fare is valid only with a reservation made through Norwegian's Casino Reservation Centers. Reservation is subject to stateroom availability and cannot be combined with any other offer. Complimentary cruise fare may be used in conjunction with the payment for a higher category stateroom, subject to availability, and the payment of additional charges, which apply. Third and fourth passenger accommodations may be provided, subject to availability, at an additional charge based on Norwegian's prevailing rates. Promotional amenities are determined based on the stateroom offered not on the purchased upgrade. This complimentary cruise fare may not be sold, assigned or transferred, is non-refundable and may not be redeemed for cash. Offer may not be combined with existing group block rates, or any other offer or event. Additional onboard charges may apply. Norwegian reserves the right to modify the terms and conditions at any time. For the full terms and conditions of this offer, visit our website at ncl.com/onboard/casino/terms. We will need some information about you so we can facilitate your redemption. After you have clicked on “Confirm” to purchase, you will be presented with some fields to complete: name, email, address, phone number. By clicking on “Confirm” below, you are consenting to PLAYSTUDIOS collecting this information and sending it too Norwegian. Norwegian will use this information primarily to facilitate the redemption of your reward. Norwegian may use it to contact you about other goods or services that they provide. Norwegian’s use of your information will be subject to its privacy policy. Go to ncl.com for further information. Norwegian Cruise Line Casino Management reserves all rights to change or cancel this promotion without notice. Our use of the information will be subject to our privacy policy, which you can find here: https://www.playstudios.com/privacy-policy/\n\nYou must use your legal name on your ID.\nYou must be 21 years or over to participate.\nThis Reward is limited to 1 per myVIP player.\nPurchase & Usage Limitations: Only ONE (1) myVIP account associated with each natural person will be valid for myVIP rewards. Additional myVIP accounts associated with any natural person will not be valid for Rewards. Loyalty points or Rewards purchased on these additional accounts are not eligible for use or redemption.\n\nPurchased awards are cancellable prior to redemption for the loyalty point cost through the redemption period indicated or through the last date of availability / expiration date indicated on the award, whichever comes first (unless otherwise stated in the terms). After an award has been redeemed by contacting the award issuer and making a reservation, no loyalty point refunds will be provided. Award or Loyalty Points have no cash value and are non-transferable. Terms and Conditions subject to change without notice. If there are more specific Terms and Conditions regarding refunds for a particular award, those Terms and Conditions will prevail."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-28T20:22:31+00:00",
+              "to": "2026-11-29T01:29:39+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-29T09:23:41+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 93,
+              "to": 92
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-29T01:29:39+00:00",
+              "to": "2026-11-29T09:23:41+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-29T18:15:46+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 92,
+              "to": 91
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-29T09:23:41+00:00",
+              "to": "2026-11-29T18:15:46+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-30T00:31:44+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 91,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-29T18:15:46+00:00",
+              "to": "2026-11-30T00:31:44+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-30T08:58:38+00:00",
+          "changes": [
+            {
+              "field": "Points",
+              "from": 250000,
+              "to": 500000
+            },
+            {
+              "field": "StrikeOutPrice",
+              "from": 500000,
+              "to": null
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-30T00:31:44+00:00",
+              "to": "2026-11-30T08:58:38+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-30T22:26:11+00:00",
+          "changes": [
+            {
+              "field": "OfferID",
+              "from": 41231,
+              "to": 41988
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-30T08:58:38+00:00",
+              "to": "2026-11-30T22:26:11+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-01T11:10:47+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 97
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-30T22:26:11+00:00",
+              "to": "2026-12-01T11:10:47+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-02T09:10:09+00:00",
+          "note": "Reward disappeared from the live myVIP feed."
+        }
+      ],
+      "PulledAt": "2026-12-02T09:10:09+00:00",
+      "LastObservedAt": "2026-12-01T11:10:47+00:00"
+    },
     {
       "AwardID": 11236,
       "OfferID": 41229,
@@ -7754,6 +10255,2347 @@
       ],
       "PulledAt": "2026-12-01T11:10:47+00:00",
       "LastObservedAt": "2026-11-30T22:26:11+00:00"
+    },
+    {
+      "AwardID": 11235,
+      "OfferID": 41987,
+      "Partner": "Norwegian Cruise Line",
+      "Reward title": "Comp 4-5 Night NCL Cruise",
+      "RewardPageTitle": "4-5 Day Cruise to Bahamas from Jacksonville, FL",
+      "Port": "Various Ports",
+      "Points": 500000,
+      "PointHistory": [
+        {
+          "observed_at": "2026-10-16T21:41:21+00:00",
+          "value": 500000
+        },
+        {
+          "observed_at": "2026-11-27T12:04:34+00:00",
+          "value": 250000
+        },
+        {
+          "observed_at": "2026-11-30T08:58:38+00:00",
+          "value": 500000
+        }
+      ],
+      "FirstObserved": "2026-10-16T21:41:21+00:00",
+      "Quantity": 100,
+      "HighestQuantityObserved": 100,
+      "SnipeText": "NEW REWARD!",
+      "SnipeCategory": "Custom",
+      "StrikeOutPrice": null,
+      "ExpireTime": "2027-01-01T04:00:00+00:00",
+      "DeparturePorts": null,
+      "Sailings": null,
+      "Ships": "Any (excluding holiday)",
+      "IsPremium": false,
+      "RewardURL": null,
+      "ImageURL": "https://pscdn-a.akamaihd.net:443/rewards/media/Images/11235Images_cropped_3.png",
+      "RewardDescription": "Your Bahamas Getaway Starts in Jacksonville! Set your sights on sun-soaked beaches, crystal-clear waters and island adventures aboard Norwegian Dawn. Enjoy a complimentary 4–5-day cruise to The Bahamas from Jacksonville, FL on select sailings from November 15, 2026, through December 18, 2027.\n\nDiscover the beauty of The Bahamas with time to explore, relax and make the most of every stop. From swimming and snorkeling in turquoise waters to soaking up the sun on the beach, there’s plenty of time to settle into island mode.\n\nWith Norwegian Dawn ready to take you there, your next Bahamas escape is closer than you think.",
+      "RewardUseByText": "This reward must be redeemed by 1/1/2027 4:00:00 AM (UTC).",
+      "RewardPageLimitText": "NCL 701PY00001kBh9w rewards are limited to 1 purchases in a 90 day period. Limit one cruise award per player, per sailing.",
+      "RewardTermsText": "Limited to one Norwegian Cruise Line in-app reward purchase every 90 days. Reservations must be made by December 31, 2026. Offer only valid on select 4–5-day sailings from Jacksonville, FL to The Bahamas on Norwegian Dawn. Sail from now to December 18, 2027. This reward is non-refundable after purchased in the rewards store. Complimentary cruise fare is reserved for the player who has claimed this offer (referred to as the 'Cruise Coupon Holder') and the second guest of the stateroom. Offer not valid on holiday sailings and peak blackout dates. It is applicable for a single discount per cruise reservation and is restricted to redemption by the individual specifically named ('Cruise Coupon Holder') on the coupon. It is applicable solely to new bookings and cannot be applied to existing reservations. This complimentary cruise fare is exclusively applicable towards the voyage fare and cannot be used towards gratuities, taxes or fees. Please note there could be up to a 72-hour delay for the application of the complimentary cruise fare towards your reservation, and once funds are applied an updated confirmation will be sent out. Complimentary cruise fare is specified in USD and cannot be exchanged for any other currency when making a reservation with Norwegian Cruise Line. The Cruise Coupon Holder must be present onboard for the sailing. If the Cruise Coupon Holder is not onboard the sailing, Norwegian will charge the full cruise fare at the current rates for the individual guest who boarded. Complimentary cruise fare may not be used for payment of any other services or products offered by Norwegian or any other fees, charges or expenses incurred by the Passengers including, without limitation, airfare, ground transportation, fuel supplement fees, land programs, administration fees, travel insurance, gratuities, amenities, goods & services available for purchase onboard Norwegian ships. Complimentary cruise fare is valid only with a reservation made through Norwegian's Casino Reservation Centers. Reservation is subject to stateroom availability and cannot be combined with any other offer. Complimentary cruise fare may be used in conjunction with the payment for a higher category stateroom, subject to availability, and the payment of additional charges, which apply. Third and fourth passenger accommodations may be provided, subject to availability, at an additional charge based on Norwegian's prevailing rates. Promotional amenities are determined based on the stateroom offered not on the purchased upgrade. This complimentary cruise fare may not be sold, assigned or transferred, is non-refundable and may not be redeemed for cash. Offer may not be combined with existing group block rates, or any other offer or event. Additional onboard charges may apply. Norwegian reserves the right to modify the terms and conditions at any time. For the full terms and conditions of this offer, visit our website at ncl.com/onboard/casino/terms. We will need some information about you so we can facilitate your redemption. After you have clicked on “Confirm” to purchase, you will be presented with some fields to complete: name, email, address, phone number. By clicking on “Confirm” below, you are consenting to PLAYSTUDIOS collecting this information and sending it too Norwegian. Norwegian will use this information primarily to facilitate the redemption of your reward. Norwegian may use it to contact you about other goods or services that they provide. Norwegian’s use of your information will be subject to its privacy policy. Go to ncl.com for further information. Norwegian Cruise Line Casino Management reserves all rights to change or cancel this promotion without notice. Our use of the information will be subject to our privacy policy, which you can find here: https://www.playstudios.com/privacy-policy/\n\nYou must use your legal name on your ID.\nYou must be 21 years or over to participate.\nThis Reward is limited to 1 per myVIP player.\nPurchase & Usage Limitations: Only ONE (1) myVIP account associated with each natural person will be valid for myVIP rewards. Additional myVIP accounts associated with any natural person will not be valid for Rewards. Loyalty points or Rewards purchased on these additional accounts are not eligible for use or redemption.\n\nPurchased awards are cancellable prior to redemption for the loyalty point cost through the redemption period indicated or through the last date of availability / expiration date indicated on the award, whichever comes first (unless otherwise stated in the terms). After an award has been redeemed by contacting the award issuer and making a reservation, no loyalty point refunds will be provided. Award or Loyalty Points have no cash value and are non-transferable. Terms and Conditions subject to change without notice. If there are more specific Terms and Conditions regarding refunds for a particular award, those Terms and Conditions will prevail.",
+      "RewardTermsExtractedAt": "2026-12-01T11:10:47+00:00",
+      "ArushaNotes": null,
+      "PointHistoryNote": null,
+      "ChangeHistory": [
+        {
+          "observed_at": "2026-10-16T23:59:47+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-16T21:41:21+00:00",
+              "to": "2026-10-16T23:59:47+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-16T23:59:47+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-16T21:41:21+00:00",
+              "to": "2026-10-16T23:59:47+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-17T04:17:43+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-16T23:59:47+00:00",
+              "to": "2026-10-17T04:17:43+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-17T08:40:37+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-17T04:17:43+00:00",
+              "to": "2026-10-17T08:40:37+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-17T12:30:15+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-17T08:40:37+00:00",
+              "to": "2026-10-17T12:30:15+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-17T15:55:20+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-17T12:30:15+00:00",
+              "to": "2026-10-17T15:55:20+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-17T18:26:36+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-17T15:55:20+00:00",
+              "to": "2026-10-17T18:26:36+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-17T20:55:55+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-17T18:26:36+00:00",
+              "to": "2026-10-17T20:55:55+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-17T23:05:03+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-17T20:55:55+00:00",
+              "to": "2026-10-17T23:05:03+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-18T01:00:17+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-17T23:05:03+00:00",
+              "to": "2026-10-18T01:00:17+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-18T05:50:20+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-18T01:00:17+00:00",
+              "to": "2026-10-18T05:50:20+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-18T10:09:57+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-18T05:50:20+00:00",
+              "to": "2026-10-18T10:09:57+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-18T14:04:15+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-18T10:09:57+00:00",
+              "to": "2026-10-18T14:04:15+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-18T17:19:47+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-18T14:04:15+00:00",
+              "to": "2026-10-18T17:19:47+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-18T19:31:03+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-18T17:19:47+00:00",
+              "to": "2026-10-18T19:31:03+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-18T21:51:00+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-18T19:31:03+00:00",
+              "to": "2026-10-18T21:51:00+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-18T23:51:35+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-18T21:51:00+00:00",
+              "to": "2026-10-18T23:51:35+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-19T03:00:32+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-18T23:51:35+00:00",
+              "to": "2026-10-19T03:00:32+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-19T08:45:48+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-19T03:00:32+00:00",
+              "to": "2026-10-19T08:45:48+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-19T15:55:05+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-19T08:45:48+00:00",
+              "to": "2026-10-19T15:55:05+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-19T21:01:20+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-19T15:55:05+00:00",
+              "to": "2026-10-19T21:01:20+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-20T00:17:34+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 98
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-19T21:01:20+00:00",
+              "to": "2026-10-20T00:17:34+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-20T05:02:22+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-20T00:17:34+00:00",
+              "to": "2026-10-20T05:02:22+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-20T09:58:59+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 98,
+              "to": 97
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-20T05:02:22+00:00",
+              "to": "2026-10-20T09:58:59+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-20T15:01:01+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 97,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-20T09:58:59+00:00",
+              "to": "2026-10-20T15:01:01+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-20T19:11:12+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-20T15:01:01+00:00",
+              "to": "2026-10-20T19:11:12+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-20T22:26:19+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-20T19:11:12+00:00",
+              "to": "2026-10-20T22:26:19+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-21T00:53:54+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-20T22:26:19+00:00",
+              "to": "2026-10-21T00:53:54+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-21T05:59:16+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-21T00:53:54+00:00",
+              "to": "2026-10-21T05:59:16+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-21T11:41:03+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-21T05:59:16+00:00",
+              "to": "2026-10-21T11:41:03+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-21T16:09:05+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-21T11:41:03+00:00",
+              "to": "2026-10-21T16:09:05+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-21T20:15:22+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-21T16:09:05+00:00",
+              "to": "2026-10-21T20:15:22+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-21T23:28:22+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-21T20:15:22+00:00",
+              "to": "2026-10-21T23:28:22+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-22T01:49:31+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-21T23:28:22+00:00",
+              "to": "2026-10-22T01:49:31+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-22T06:48:22+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-22T01:49:31+00:00",
+              "to": "2026-10-22T06:48:22+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-22T12:33:28+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-22T06:48:22+00:00",
+              "to": "2026-10-22T12:33:28+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-22T17:37:34+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-22T12:33:28+00:00",
+              "to": "2026-10-22T17:37:34+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-22T20:49:34+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-22T17:37:34+00:00",
+              "to": "2026-10-22T20:49:34+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-22T23:46:37+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-22T20:49:34+00:00",
+              "to": "2026-10-22T23:46:37+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-23T02:03:17+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-22T23:46:37+00:00",
+              "to": "2026-10-23T02:03:17+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-23T07:24:47+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-23T02:03:17+00:00",
+              "to": "2026-10-23T07:24:47+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-23T12:51:40+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-23T07:24:47+00:00",
+              "to": "2026-10-23T12:51:40+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-23T17:40:30+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-23T12:51:40+00:00",
+              "to": "2026-10-23T17:40:30+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-23T20:41:06+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-23T17:40:30+00:00",
+              "to": "2026-10-23T20:41:06+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-23T23:35:46+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-23T20:41:06+00:00",
+              "to": "2026-10-23T23:35:46+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-24T01:58:42+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-23T23:35:46+00:00",
+              "to": "2026-10-24T01:58:42+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-24T07:14:35+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-24T01:58:42+00:00",
+              "to": "2026-10-24T07:14:35+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-24T12:06:24+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-24T07:14:35+00:00",
+              "to": "2026-10-24T12:06:24+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-24T15:55:43+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-24T12:06:24+00:00",
+              "to": "2026-10-24T15:55:43+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-24T18:45:53+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-24T15:55:43+00:00",
+              "to": "2026-10-24T18:45:53+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-24T21:16:23+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-24T18:45:53+00:00",
+              "to": "2026-10-24T21:16:23+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-24T23:25:47+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-24T21:16:23+00:00",
+              "to": "2026-10-24T23:25:47+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-25T01:36:10+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-24T23:25:47+00:00",
+              "to": "2026-10-25T01:36:10+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-25T06:52:32+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-25T01:36:10+00:00",
+              "to": "2026-10-25T06:52:32+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-25T12:20:54+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-25T06:52:32+00:00",
+              "to": "2026-10-25T12:20:54+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-25T16:39:14+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-25T12:20:54+00:00",
+              "to": "2026-10-25T16:39:14+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-25T19:21:25+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-25T16:39:14+00:00",
+              "to": "2026-10-25T19:21:25+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-25T21:58:31+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-25T19:21:25+00:00",
+              "to": "2026-10-25T21:58:31+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-26T00:16:28+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-25T21:58:31+00:00",
+              "to": "2026-10-26T00:16:28+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-26T05:01:40+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-26T00:16:28+00:00",
+              "to": "2026-10-26T05:01:40+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-26T11:01:17+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-26T05:01:40+00:00",
+              "to": "2026-10-26T11:01:17+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-26T17:19:03+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-26T11:01:17+00:00",
+              "to": "2026-10-26T17:19:03+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-26T21:43:35+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-26T17:19:03+00:00",
+              "to": "2026-10-26T21:43:35+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-27T00:56:50+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-26T21:43:35+00:00",
+              "to": "2026-10-27T00:56:50+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-27T06:13:53+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-27T00:56:50+00:00",
+              "to": "2026-10-27T06:13:53+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-27T12:29:01+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-27T06:13:53+00:00",
+              "to": "2026-10-27T12:29:01+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-27T18:15:24+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-27T12:29:01+00:00",
+              "to": "2026-10-27T18:15:24+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-27T22:26:43+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-27T18:15:24+00:00",
+              "to": "2026-10-27T22:26:43+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-28T01:40:41+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-27T22:26:43+00:00",
+              "to": "2026-10-28T01:40:41+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-28T07:34:08+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-28T01:40:41+00:00",
+              "to": "2026-10-28T07:34:08+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-28T14:29:39+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 98
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-28T07:34:08+00:00",
+              "to": "2026-10-28T14:29:39+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-28T19:51:47+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 98,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-28T14:29:39+00:00",
+              "to": "2026-10-28T19:51:47+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-28T23:50:45+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-28T19:51:47+00:00",
+              "to": "2026-10-28T23:50:45+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-29T03:50:46+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-28T23:50:45+00:00",
+              "to": "2026-10-29T03:50:46+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-29T10:39:14+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-29T03:50:46+00:00",
+              "to": "2026-10-29T10:39:14+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-29T17:07:32+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-29T10:39:14+00:00",
+              "to": "2026-10-29T17:07:32+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-29T21:49:15+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-29T17:07:32+00:00",
+              "to": "2026-10-29T21:49:15+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-30T01:25:19+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-29T21:49:15+00:00",
+              "to": "2026-10-30T01:25:19+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-30T07:42:55+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-30T01:25:19+00:00",
+              "to": "2026-10-30T07:42:55+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-30T14:36:38+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-30T07:42:55+00:00",
+              "to": "2026-10-30T14:36:38+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-30T19:43:11+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-30T14:36:38+00:00",
+              "to": "2026-10-30T19:43:11+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-30T23:18:52+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-30T19:43:11+00:00",
+              "to": "2026-10-30T23:18:52+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-31T02:33:21+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-30T23:18:52+00:00",
+              "to": "2026-10-31T02:33:21+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-31T08:51:23+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-31T02:33:21+00:00",
+              "to": "2026-10-31T08:51:23+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-31T14:58:02+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-31T08:51:23+00:00",
+              "to": "2026-10-31T14:58:02+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-31T19:15:51+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-31T14:58:02+00:00",
+              "to": "2026-10-31T19:15:51+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-10-31T22:37:25+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-31T19:15:51+00:00",
+              "to": "2026-10-31T22:37:25+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-01T01:29:00+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-10-31T22:37:25+00:00",
+              "to": "2026-11-01T01:29:00+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-01T08:07:05+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-01T01:29:00+00:00",
+              "to": "2026-11-01T08:07:05+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-01T15:06:05+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-01T08:07:05+00:00",
+              "to": "2026-11-01T15:06:05+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-01T19:38:36+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-01T15:06:05+00:00",
+              "to": "2026-11-01T19:38:36+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-01T23:09:23+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-01T19:38:36+00:00",
+              "to": "2026-11-01T23:09:23+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-02T02:37:52+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-01T23:09:23+00:00",
+              "to": "2026-11-02T02:37:52+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-02T09:58:43+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-02T02:37:52+00:00",
+              "to": "2026-11-02T09:58:43+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-02T20:19:08+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-02T09:58:43+00:00",
+              "to": "2026-11-02T20:19:08+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-03T02:29:35+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-02T20:19:08+00:00",
+              "to": "2026-11-03T02:29:35+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-03T10:02:00+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-03T02:29:35+00:00",
+              "to": "2026-11-03T10:02:00+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-03T17:48:14+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-03T10:02:00+00:00",
+              "to": "2026-11-03T17:48:14+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-03T22:36:12+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-03T17:48:14+00:00",
+              "to": "2026-11-03T22:36:12+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-04T02:42:44+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-03T22:36:12+00:00",
+              "to": "2026-11-04T02:42:44+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-04T09:59:17+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-04T02:42:44+00:00",
+              "to": "2026-11-04T09:59:17+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-04T17:58:28+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 98
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-04T09:59:17+00:00",
+              "to": "2026-11-04T17:58:28+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-04T23:37:02+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-04T17:58:28+00:00",
+              "to": "2026-11-04T23:37:02+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-05T03:44:48+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-04T23:37:02+00:00",
+              "to": "2026-11-05T03:44:48+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-05T11:40:05+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 98,
+              "to": 96
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-05T03:44:48+00:00",
+              "to": "2026-11-05T11:40:05+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-05T19:05:47+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-05T11:40:05+00:00",
+              "to": "2026-11-05T19:05:47+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-06T00:11:45+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 96,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-05T19:05:47+00:00",
+              "to": "2026-11-06T00:11:45+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-06T07:03:37+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 98
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-06T00:11:45+00:00",
+              "to": "2026-11-06T07:03:37+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-06T14:58:28+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 98,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-06T07:03:37+00:00",
+              "to": "2026-11-06T14:58:28+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-06T20:51:38+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-06T14:58:28+00:00",
+              "to": "2026-11-06T20:51:38+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-07T00:35:11+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-06T20:51:38+00:00",
+              "to": "2026-11-07T00:35:11+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-07T06:35:41+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-07T00:35:11+00:00",
+              "to": "2026-11-07T06:35:41+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-07T13:33:05+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-07T06:35:41+00:00",
+              "to": "2026-11-07T13:33:05+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-07T18:17:14+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-07T13:33:05+00:00",
+              "to": "2026-11-07T18:17:14+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-07T22:04:09+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-07T18:17:14+00:00",
+              "to": "2026-11-07T22:04:09+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-08T01:24:01+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-07T22:04:09+00:00",
+              "to": "2026-11-08T01:24:01+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-08T07:56:34+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-08T01:24:01+00:00",
+              "to": "2026-11-08T07:56:34+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-08T15:06:05+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-08T07:56:34+00:00",
+              "to": "2026-11-08T15:06:05+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-08T19:40:05+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-08T15:06:05+00:00",
+              "to": "2026-11-08T19:40:05+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-08T23:13:19+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-08T19:40:05+00:00",
+              "to": "2026-11-08T23:13:19+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-09T02:46:10+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-08T23:13:19+00:00",
+              "to": "2026-11-09T02:46:10+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-09T10:27:24+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-09T02:46:10+00:00",
+              "to": "2026-11-09T10:27:24+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-09T21:03:23+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-09T10:27:24+00:00",
+              "to": "2026-11-09T21:03:23+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-10T03:30:10+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-09T21:03:23+00:00",
+              "to": "2026-11-10T03:30:10+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-10T11:44:10+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-10T03:30:10+00:00",
+              "to": "2026-11-10T11:44:10+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-10T18:55:54+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-10T11:44:10+00:00",
+              "to": "2026-11-10T18:55:54+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-11T00:00:05+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-10T18:55:54+00:00",
+              "to": "2026-11-11T00:00:05+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-11T06:02:17+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-11T00:00:05+00:00",
+              "to": "2026-11-11T06:02:17+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-11T14:09:28+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-11T06:02:17+00:00",
+              "to": "2026-11-11T14:09:28+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-11T21:28:25+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-11T14:09:28+00:00",
+              "to": "2026-11-11T21:28:25+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-12T02:29:53+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-11T21:28:25+00:00",
+              "to": "2026-11-12T02:29:53+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-12T10:15:35+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-12T02:29:53+00:00",
+              "to": "2026-11-12T10:15:35+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-12T18:26:57+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-12T10:15:35+00:00",
+              "to": "2026-11-12T18:26:57+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-12T23:51:57+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-12T18:26:57+00:00",
+              "to": "2026-11-12T23:51:57+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-13T04:56:34+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-12T23:51:57+00:00",
+              "to": "2026-11-13T04:56:34+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-13T13:02:07+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-13T04:56:34+00:00",
+              "to": "2026-11-13T13:02:07+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-13T20:28:01+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-13T13:02:07+00:00",
+              "to": "2026-11-13T20:28:01+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-14T01:00:43+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-13T20:28:01+00:00",
+              "to": "2026-11-14T01:00:43+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-14T07:34:00+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-14T01:00:43+00:00",
+              "to": "2026-11-14T07:34:00+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-14T14:30:17+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-14T07:34:00+00:00",
+              "to": "2026-11-14T14:30:17+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-14T19:28:06+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-14T14:30:17+00:00",
+              "to": "2026-11-14T19:28:06+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-14T23:22:04+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-14T19:28:06+00:00",
+              "to": "2026-11-14T23:22:04+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-15T02:56:47+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-14T23:22:04+00:00",
+              "to": "2026-11-15T02:56:47+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-15T10:44:09+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-15T02:56:47+00:00",
+              "to": "2026-11-15T10:44:09+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-15T17:28:04+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-15T10:44:09+00:00",
+              "to": "2026-11-15T17:28:04+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-15T22:03:39+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-15T17:28:04+00:00",
+              "to": "2026-11-15T22:03:39+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-16T01:58:40+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-15T22:03:39+00:00",
+              "to": "2026-11-16T01:58:40+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-16T09:31:55+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-16T01:58:40+00:00",
+              "to": "2026-11-16T09:31:55+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-16T19:50:13+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-16T09:31:55+00:00",
+              "to": "2026-11-16T19:50:13+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-17T02:42:55+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-16T19:50:13+00:00",
+              "to": "2026-11-17T02:42:55+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-17T11:15:50+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 98
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-17T02:42:55+00:00",
+              "to": "2026-11-17T11:15:50+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-17T19:56:25+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 98,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-17T11:15:50+00:00",
+              "to": "2026-11-17T19:56:25+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-18T02:23:10+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-17T19:56:25+00:00",
+              "to": "2026-11-18T02:23:10+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-18T10:41:17+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-18T02:23:10+00:00",
+              "to": "2026-11-18T10:41:17+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-18T19:09:31+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-18T10:41:17+00:00",
+              "to": "2026-11-18T19:09:31+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-19T01:18:37+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-18T19:09:31+00:00",
+              "to": "2026-11-19T01:18:37+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-19T08:56:10+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-19T01:18:37+00:00",
+              "to": "2026-11-19T08:56:10+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-19T18:12:40+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-19T08:56:10+00:00",
+              "to": "2026-11-19T18:12:40+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-20T00:43:26+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-19T18:12:40+00:00",
+              "to": "2026-11-20T00:43:26+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-20T07:50:35+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-20T00:43:26+00:00",
+              "to": "2026-11-20T07:50:35+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-20T16:34:33+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 98
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-20T07:50:35+00:00",
+              "to": "2026-11-20T16:34:33+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-20T22:49:02+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 98,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-20T16:34:33+00:00",
+              "to": "2026-11-20T22:49:02+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-21T03:37:59+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-20T22:49:02+00:00",
+              "to": "2026-11-21T03:37:59+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-21T11:50:48+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 98
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-21T03:37:59+00:00",
+              "to": "2026-11-21T11:50:48+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-21T18:34:20+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 98,
+              "to": 96
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-21T11:50:48+00:00",
+              "to": "2026-11-21T18:34:20+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-21T23:35:17+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 96,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-21T18:34:20+00:00",
+              "to": "2026-11-21T23:35:17+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-22T03:28:49+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-21T23:35:17+00:00",
+              "to": "2026-11-22T03:28:49+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-22T11:58:01+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-22T03:28:49+00:00",
+              "to": "2026-11-22T11:58:01+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-22T19:30:21+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-22T11:58:01+00:00",
+              "to": "2026-11-22T19:30:21+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-23T00:28:05+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-22T19:30:21+00:00",
+              "to": "2026-11-23T00:28:05+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-23T08:10:19+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 98
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-23T00:28:05+00:00",
+              "to": "2026-11-23T08:10:19+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-23T20:23:32+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 98,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-23T08:10:19+00:00",
+              "to": "2026-11-23T20:23:32+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-24T04:58:09+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-23T20:23:32+00:00",
+              "to": "2026-11-24T04:58:09+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-24T15:47:12+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-24T04:58:09+00:00",
+              "to": "2026-11-24T15:47:12+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-25T00:10:46+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-24T15:47:12+00:00",
+              "to": "2026-11-25T00:10:46+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-25T08:53:47+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-25T00:10:46+00:00",
+              "to": "2026-11-25T08:53:47+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-25T19:10:27+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-25T08:53:47+00:00",
+              "to": "2026-11-25T19:10:27+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-26T02:18:09+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-25T19:10:27+00:00",
+              "to": "2026-11-26T02:18:09+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-26T11:09:37+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-26T02:18:09+00:00",
+              "to": "2026-11-26T11:09:37+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-26T20:19:06+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-26T11:09:37+00:00",
+              "to": "2026-11-26T20:19:06+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-27T02:59:39+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 99
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-26T20:19:06+00:00",
+              "to": "2026-11-27T02:59:39+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-27T12:04:34+00:00",
+          "changes": [
+            {
+              "field": "Points",
+              "from": 500000,
+              "to": 250000
+            },
+            {
+              "field": "Quantity",
+              "from": 99,
+              "to": 93
+            },
+            {
+              "field": "StrikeOutPrice",
+              "from": null,
+              "to": 500000
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-27T02:59:39+00:00",
+              "to": "2026-11-27T12:04:34+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-27T21:09:54+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 93,
+              "to": 90
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-27T12:04:34+00:00",
+              "to": "2026-11-27T21:09:54+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-28T03:22:55+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 90,
+              "to": 76
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-27T21:09:54+00:00",
+              "to": "2026-11-28T03:22:55+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-28T12:09:03+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 76,
+              "to": 73
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-28T03:22:55+00:00",
+              "to": "2026-11-28T12:09:03+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-28T20:22:31+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 73,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-28T12:09:03+00:00",
+              "to": "2026-11-28T20:22:31+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-29T01:29:39+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 100,
+              "to": 94
+            },
+            {
+              "field": "ExpireTime",
+              "from": "2026-12-31T22:42:00+00:00",
+              "to": "2027-01-01T04:00:00+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 12/31/2026 10:42:00 PM (UTC).",
+              "to": "This reward must be redeemed by 1/1/2027 4:00:00 AM (UTC)."
+            },
+            {
+              "field": "RewardTermsText",
+              "from": "Limited to one Norwegian Cruise Line in-app reward purchase every 90 days. Reservations must be made by November 30, 2026. Offer only valid on select 4–5-day sailings from Jacksonville, FL to The Bahamas on Norwegian Dawn. Sail from November 15, 2026, to December 18, 2027. This reward is non-refundable after purchased in the rewards store. Complimentary cruise fare is reserved for the player who has claimed this offer (referred to as the 'Cruise Coupon Holder') and the second guest of the stateroom. Offer not valid on holiday sailings and peak blackout dates. It is applicable for a single discount per cruise reservation and is restricted to redemption by the individual specifically named ('Cruise Coupon Holder') on the coupon. It is applicable solely to new bookings and cannot be applied to existing reservations. This complimentary cruise fare is exclusively applicable towards the voyage fare and cannot be used towards gratuities, taxes or fees. Please note there could be up to a 72-hour delay for the application of the complimentary cruise fare towards your reservation, and once funds are applied an updated confirmation will be sent out. Complimentary cruise fare is specified in USD and cannot be exchanged for any other currency when making a reservation with Norwegian Cruise Line. The Cruise Coupon Holder must be present onboard for the sailing. If the Cruise Coupon Holder is not onboard the sailing, Norwegian will charge the full cruise fare at the current rates for the individual guest who boarded. Complimentary cruise fare may not be used for payment of any other services or products offered by Norwegian or any other fees, charges or expenses incurred by the Passengers including, without limitation, airfare, ground transportation, fuel supplement fees, land programs, administration fees, travel insurance, gratuities, amenities, goods & services available for purchase onboard Norwegian ships. Complimentary cruise fare is valid only with a reservation made through Norwegian's Casino Reservation Centers. Reservation is subject to stateroom availability and cannot be combined with any other offer. Complimentary cruise fare may be used in conjunction with the payment for a higher category stateroom, subject to availability, and the payment of additional charges, which apply. Third and fourth passenger accommodations may be provided, subject to availability, at an additional charge based on Norwegian's prevailing rates. Promotional amenities are determined based on the stateroom offered not on the purchased upgrade. This complimentary cruise fare may not be sold, assigned or transferred, is non-refundable and may not be redeemed for cash. Offer may not be combined with existing group block rates, or any other offer or event. Additional onboard charges may apply. Norwegian reserves the right to modify the terms and conditions at any time. For the full terms and conditions of this offer, visit our website at ncl.com/onboard/casino/terms. We will need some information about you so we can facilitate your redemption. After you have clicked on “Confirm” to purchase, you will be presented with some fields to complete: name, email, address, phone number. By clicking on “Confirm” below, you are consenting to PLAYSTUDIOS collecting this information and sending it too Norwegian. Norwegian will use this information primarily to facilitate the redemption of your reward. Norwegian may use it to contact you about other goods or services that they provide. Norwegian’s use of your information will be subject to its privacy policy. Go to ncl.com for further information. Norwegian Cruise Line Casino Management reserves all rights to change or cancel this promotion without notice. Our use of the information will be subject to our privacy policy, which you can find here: https://www.playstudios.com/privacy-policy/\n\nYou must use your legal name on your ID.\nYou must be 21 years or over to participate.\nThis Reward is limited to 1 per myVIP player.\nPurchase & Usage Limitations: Only ONE (1) myVIP account associated with each natural person will be valid for myVIP rewards. Additional myVIP accounts associated with any natural person will not be valid for Rewards. Loyalty points or Rewards purchased on these additional accounts are not eligible for use or redemption.\n\nPurchased awards are cancellable prior to redemption for the loyalty point cost through the redemption period indicated or through the last date of availability / expiration date indicated on the award, whichever comes first (unless otherwise stated in the terms). After an award has been redeemed by contacting the award issuer and making a reservation, no loyalty point refunds will be provided. Award or Loyalty Points have no cash value and are non-transferable. Terms and Conditions subject to change without notice. If there are more specific Terms and Conditions regarding refunds for a particular award, those Terms and Conditions will prevail.",
+              "to": "Limited to one Norwegian Cruise Line in-app reward purchase every 90 days. Reservations must be made by December 31, 2026. Offer only valid on select 4–5-day sailings from Jacksonville, FL to The Bahamas on Norwegian Dawn. Sail from now to December 18, 2027. This reward is non-refundable after purchased in the rewards store. Complimentary cruise fare is reserved for the player who has claimed this offer (referred to as the 'Cruise Coupon Holder') and the second guest of the stateroom. Offer not valid on holiday sailings and peak blackout dates. It is applicable for a single discount per cruise reservation and is restricted to redemption by the individual specifically named ('Cruise Coupon Holder') on the coupon. It is applicable solely to new bookings and cannot be applied to existing reservations. This complimentary cruise fare is exclusively applicable towards the voyage fare and cannot be used towards gratuities, taxes or fees. Please note there could be up to a 72-hour delay for the application of the complimentary cruise fare towards your reservation, and once funds are applied an updated confirmation will be sent out. Complimentary cruise fare is specified in USD and cannot be exchanged for any other currency when making a reservation with Norwegian Cruise Line. The Cruise Coupon Holder must be present onboard for the sailing. If the Cruise Coupon Holder is not onboard the sailing, Norwegian will charge the full cruise fare at the current rates for the individual guest who boarded. Complimentary cruise fare may not be used for payment of any other services or products offered by Norwegian or any other fees, charges or expenses incurred by the Passengers including, without limitation, airfare, ground transportation, fuel supplement fees, land programs, administration fees, travel insurance, gratuities, amenities, goods & services available for purchase onboard Norwegian ships. Complimentary cruise fare is valid only with a reservation made through Norwegian's Casino Reservation Centers. Reservation is subject to stateroom availability and cannot be combined with any other offer. Complimentary cruise fare may be used in conjunction with the payment for a higher category stateroom, subject to availability, and the payment of additional charges, which apply. Third and fourth passenger accommodations may be provided, subject to availability, at an additional charge based on Norwegian's prevailing rates. Promotional amenities are determined based on the stateroom offered not on the purchased upgrade. This complimentary cruise fare may not be sold, assigned or transferred, is non-refundable and may not be redeemed for cash. Offer may not be combined with existing group block rates, or any other offer or event. Additional onboard charges may apply. Norwegian reserves the right to modify the terms and conditions at any time. For the full terms and conditions of this offer, visit our website at ncl.com/onboard/casino/terms. We will need some information about you so we can facilitate your redemption. After you have clicked on “Confirm” to purchase, you will be presented with some fields to complete: name, email, address, phone number. By clicking on “Confirm” below, you are consenting to PLAYSTUDIOS collecting this information and sending it too Norwegian. Norwegian will use this information primarily to facilitate the redemption of your reward. Norwegian may use it to contact you about other goods or services that they provide. Norwegian’s use of your information will be subject to its privacy policy. Go to ncl.com for further information. Norwegian Cruise Line Casino Management reserves all rights to change or cancel this promotion without notice. Our use of the information will be subject to our privacy policy, which you can find here: https://www.playstudios.com/privacy-policy/\n\nYou must use your legal name on your ID.\nYou must be 21 years or over to participate.\nThis Reward is limited to 1 per myVIP player.\nPurchase & Usage Limitations: Only ONE (1) myVIP account associated with each natural person will be valid for myVIP rewards. Additional myVIP accounts associated with any natural person will not be valid for Rewards. Loyalty points or Rewards purchased on these additional accounts are not eligible for use or redemption.\n\nPurchased awards are cancellable prior to redemption for the loyalty point cost through the redemption period indicated or through the last date of availability / expiration date indicated on the award, whichever comes first (unless otherwise stated in the terms). After an award has been redeemed by contacting the award issuer and making a reservation, no loyalty point refunds will be provided. Award or Loyalty Points have no cash value and are non-transferable. Terms and Conditions subject to change without notice. If there are more specific Terms and Conditions regarding refunds for a particular award, those Terms and Conditions will prevail."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-28T20:22:31+00:00",
+              "to": "2026-11-29T01:29:39+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-29T09:23:41+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 94,
+              "to": 93
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-29T01:29:39+00:00",
+              "to": "2026-11-29T09:23:41+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-29T18:15:46+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 93,
+              "to": 91
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-29T09:23:41+00:00",
+              "to": "2026-11-29T18:15:46+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-30T00:31:44+00:00",
+          "changes": [
+            {
+              "field": "Quantity",
+              "from": 91,
+              "to": 96
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-29T18:15:46+00:00",
+              "to": "2026-11-30T00:31:44+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-30T08:58:38+00:00",
+          "changes": [
+            {
+              "field": "Points",
+              "from": 250000,
+              "to": 500000
+            },
+            {
+              "field": "Quantity",
+              "from": 96,
+              "to": 95
+            },
+            {
+              "field": "StrikeOutPrice",
+              "from": 500000,
+              "to": null
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-30T00:31:44+00:00",
+              "to": "2026-11-30T08:58:38+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-11-30T22:26:11+00:00",
+          "changes": [
+            {
+              "field": "OfferID",
+              "from": 41228,
+              "to": 41987
+            },
+            {
+              "field": "Quantity",
+              "from": 95,
+              "to": 100
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-30T08:58:38+00:00",
+              "to": "2026-11-30T22:26:11+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-01T11:10:47+00:00",
+          "changes": [
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-11-30T22:26:11+00:00",
+              "to": "2026-12-01T11:10:47+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-02T09:10:09+00:00",
+          "note": "Reward disappeared from the live myVIP feed."
+        }
+      ],
+      "PulledAt": "2026-12-02T09:10:09+00:00",
+      "LastObservedAt": "2026-12-01T11:10:47+00:00"
     },
     {
       "AwardID": 11024,
