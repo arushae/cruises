@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T17:38:44+00:00",
+  "checked_at": "2026-12-29T22:53:39+00:00",
   "source_url": "https://loyalty-award-api.myvip.co/api/proxy/rewards/section/destination/8",
   "rewards": [
     {
@@ -12596,6 +12596,1189 @@
       ],
       "PulledAt": "2026-12-02T09:10:09+00:00",
       "LastObservedAt": "2026-12-01T11:10:47+00:00"
+    },
+    {
+      "AwardID": 11514,
+      "OfferID": 42143,
+      "Partner": "Royal Caribbean",
+      "Reward title": "5NT Cruise From Shanghai",
+      "RewardPageTitle": "Cruise for 2 - 5 NT NAGASAKI & KAGOSHIMA 4/18",
+      "Port": "Spectrum of the Seas",
+      "Points": 280000,
+      "PointHistory": [
+        {
+          "observed_at": "2026-12-16T09:54:13+00:00",
+          "value": 280000
+        }
+      ],
+      "FirstObserved": "2026-12-16T09:54:13+00:00",
+      "Quantity": 0,
+      "HighestQuantityObserved": 0,
+      "SnipeText": "sold out",
+      "SnipeCategory": "SoldOut",
+      "StrikeOutPrice": null,
+      "ExpireTime": "2027-01-28T17:38:45.1483079+00:00",
+      "DeparturePorts": "Shanghai (Baoshan), China",
+      "Sailings": "4/18/2027",
+      "Ships": "Spectrum of the Seas",
+      "IsPremium": false,
+      "RewardURL": null,
+      "ImageURL": "https://pscdn-a.akamaihd.net:443/rewards/media/Images/11514Images_cropped_1.png",
+      "RewardDescription": "Enjoy a sailing for 2 on Royal Caribbeans Spectrum of the Seas out of Shanghai (Baoshan), China for 5 nights sailing on 4/18/2027 in an interior cabin. Taxes, gratuities, and other fees may apply. \n\nDive headfirst into adventure on a 5-night cruise to discover the wonders of Asia. Depart from Shanghai (Baoshan), China on Spectrum of the Seas for your epic journey through unforgettable landscapes and world-renowned cities. Gaze in awe and wonder at wow-worthy architecture and natural beauty as you travel throughout the region.",
+      "RewardUseByText": "This reward must be redeemed by 1/28/2027 5:38:47 PM (UTC).",
+      "RewardPageLimitText": "RCCL Comp Cruise rewards are limited to 2 purchases in a 90 day period. Limit one cruise reward per player, per sailing.",
+      "RewardTermsText": "Please allow 24 hours post purchase prior to emailing. New Reservations only. For existing bookings prior to final payment, the booking must be repriced to add the offer. This complimentary cruise only offer is valid for one (1) interior stateroom, including complimentary dining venues and entertainment, for the specified ship(s) and sail date(s) and stateroom category(ies) for the qualified recipient redeeming the reward and one (1) guest, double occupancy. Exclusions include, but are not limited to, all taxes, fees and port expenses, online booking fee, gratuities, applicable fuel surcharges, upgrades, additional guests in the stateroom, additional staterooms, air and ground transfers to/from the embarkation and debarkation ports, and onboard expense account items for products and services rendered. This reward applies to NEW individual bookings within 7 days and must be booked with Royal Caribbean’s Casino Royale Reservation Center at VIPClubroyale@rccl.com. Offer is nontransferable, is not combinable with any other offer and is subject to casino capacity and stateroom availability at the time of booking. This reward is not combinable with any other myVIP rewards. Must be 21 years of age or older. The guest redeeming the offer must sail on the reservation the reward was applied on. Additional guests may be added to this reservation at prevailing rates. Misrepresentation of reward will void this offer and re-fare booking to prevailing rate. This offer has no cash value and is nontransferable. Additional terms, conditions and restrictions apply. Please visit www.royalcaribbean.com/terms-and-conditions/casino-promotions, for full terms and conditions. Royal Caribbean Cruises Ltd. reserves the right to correct any errors, inaccuracies or omissions and to cancel any bookings made in error, with no further obligations to you, even after your receipt of an order confirmation or shipping notice from Royal Caribbean at any time without prior notice. ©2024 Royal Caribbean Cruises Ltd. Ships' registry: The Bahamas.\n\nYou must use your legal name on your ID.\nYou must be 21 years or over to participate.\nThis Reward is limited to 1 per myVIP player.\nPurchase & Usage Limitations: Only ONE (1) myVIP account associated with each natural person will be valid for myVIP rewards. Additional myVIP accounts associated with any natural person will not be valid for Rewards. Loyalty points or Rewards purchased on these additional accounts are not eligible for use or redemption.\n\nPurchased rewards are refundable prior to redemption for the loyalty point cost through the redemption period indicated or through the last date of availability / expiration date indicated on the reward, whichever comes first. After a reward has been redeemed by contacting the reward issuer and making a reservation, no loyalty point refunds will be provided. Reward or Loyalty Points have no cash value and are non-transferable. Terms and Conditions subject to change without notice. If there are more specific Terms and Conditions regarding refunds for a particular reward, those Terms and Conditions will prevail.",
+      "RewardTermsExtractedAt": "2026-12-29T17:38:44+00:00",
+      "ArushaNotes": null,
+      "PointHistoryNote": null,
+      "ChangeHistory": [
+        {
+          "observed_at": "2026-12-16T19:54:50+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-15T09:54:13.9866274+00:00",
+              "to": "2027-01-15T19:54:50.3504388+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/15/2027 9:54:15 AM (UTC).",
+              "to": "This reward must be redeemed by 1/15/2027 7:54:52 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-16T09:54:13+00:00",
+              "to": "2026-12-16T19:54:50+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-16T19:54:50+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-15T09:54:13.9866274+00:00",
+              "to": "2027-01-15T19:54:50.3504388+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/15/2027 9:54:15 AM (UTC).",
+              "to": "This reward must be redeemed by 1/15/2027 7:54:52 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-16T09:54:13+00:00",
+              "to": "2026-12-16T19:54:50+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-17T01:24:13+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-15T19:54:50.3504388+00:00",
+              "to": "2027-01-16T01:24:13.5868719+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/15/2027 7:54:52 PM (UTC).",
+              "to": "This reward must be redeemed by 1/16/2027 1:24:15 AM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-16T19:54:50+00:00",
+              "to": "2026-12-17T01:24:13+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-17T07:44:53+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-16T01:24:13.5868719+00:00",
+              "to": "2027-01-16T07:44:53.2188436+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/16/2027 1:24:15 AM (UTC).",
+              "to": "This reward must be redeemed by 1/16/2027 7:44:56 AM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-17T01:24:13+00:00",
+              "to": "2026-12-17T07:44:53+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-17T14:40:46+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-16T07:44:53.2188436+00:00",
+              "to": "2027-01-16T14:40:46.9608657+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/16/2027 7:44:56 AM (UTC).",
+              "to": "This reward must be redeemed by 1/16/2027 2:40:49 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-17T07:44:53+00:00",
+              "to": "2026-12-17T14:40:46+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-17T19:25:34+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-16T14:40:46.9608657+00:00",
+              "to": "2027-01-16T19:25:34.9650269+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/16/2027 2:40:49 PM (UTC).",
+              "to": "This reward must be redeemed by 1/16/2027 7:25:36 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-17T14:40:46+00:00",
+              "to": "2026-12-17T19:25:34+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-17T23:03:15+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-16T19:25:34.9650269+00:00",
+              "to": "2027-01-16T23:03:15.6950517+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/16/2027 7:25:36 PM (UTC).",
+              "to": "This reward must be redeemed by 1/16/2027 11:03:17 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-17T19:25:34+00:00",
+              "to": "2026-12-17T23:03:15+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-18T02:12:23+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-16T23:03:15.6950517+00:00",
+              "to": "2027-01-17T02:12:24.1113968+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/16/2027 11:03:17 PM (UTC).",
+              "to": "This reward must be redeemed by 1/17/2027 2:12:26 AM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-17T23:03:15+00:00",
+              "to": "2026-12-18T02:12:23+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-18T08:31:14+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-17T02:12:24.1113968+00:00",
+              "to": "2027-01-17T08:31:14.492343+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/17/2027 2:12:26 AM (UTC).",
+              "to": "This reward must be redeemed by 1/17/2027 8:31:16 AM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-18T02:12:23+00:00",
+              "to": "2026-12-18T08:31:14+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-18T15:18:09+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-17T08:31:14.492343+00:00",
+              "to": "2027-01-17T15:18:09.3942081+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/17/2027 8:31:16 AM (UTC).",
+              "to": "This reward must be redeemed by 1/17/2027 3:18:11 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-18T08:31:14+00:00",
+              "to": "2026-12-18T15:18:09+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-18T19:53:02+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-17T15:18:09.3942081+00:00",
+              "to": "2027-01-17T19:53:02.7274683+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/17/2027 3:18:11 PM (UTC).",
+              "to": "This reward must be redeemed by 1/17/2027 7:53:04 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-18T15:18:09+00:00",
+              "to": "2026-12-18T19:53:02+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-18T23:38:30+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-17T19:53:02.7274683+00:00",
+              "to": "2027-01-17T23:38:30.3377896+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/17/2027 7:53:04 PM (UTC).",
+              "to": "This reward must be redeemed by 1/17/2027 11:38:32 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-18T19:53:02+00:00",
+              "to": "2026-12-18T23:38:30+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-19T02:45:26+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-17T23:38:30.3377896+00:00",
+              "to": "2027-01-18T02:45:26.552732+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/17/2027 11:38:32 PM (UTC).",
+              "to": "This reward must be redeemed by 1/18/2027 2:45:28 AM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-18T23:38:30+00:00",
+              "to": "2026-12-19T02:45:26+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-19T08:43:10+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-18T02:45:26.552732+00:00",
+              "to": "2027-01-18T08:43:11.0154129+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/18/2027 2:45:28 AM (UTC).",
+              "to": "This reward must be redeemed by 1/18/2027 8:43:12 AM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-19T02:45:26+00:00",
+              "to": "2026-12-19T08:43:10+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-19T14:45:39+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-18T08:43:11.0154129+00:00",
+              "to": "2027-01-18T14:45:39.9991414+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/18/2027 8:43:12 AM (UTC).",
+              "to": "This reward must be redeemed by 1/18/2027 2:45:42 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-19T08:43:10+00:00",
+              "to": "2026-12-19T14:45:39+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-19T18:56:20+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-18T14:45:39.9991414+00:00",
+              "to": "2027-01-18T18:56:20.7381974+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/18/2027 2:45:42 PM (UTC).",
+              "to": "This reward must be redeemed by 1/18/2027 6:56:22 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-19T14:45:39+00:00",
+              "to": "2026-12-19T18:56:20+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-19T22:03:04+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-18T18:56:20.7381974+00:00",
+              "to": "2027-01-18T22:03:04.9069608+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/18/2027 6:56:22 PM (UTC).",
+              "to": "This reward must be redeemed by 1/18/2027 10:03:07 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-19T18:56:20+00:00",
+              "to": "2026-12-19T22:03:04+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-20T00:53:11+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-18T22:03:04.9069608+00:00",
+              "to": "2027-01-19T00:53:11.9265264+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/18/2027 10:03:07 PM (UTC).",
+              "to": "This reward must be redeemed by 1/19/2027 12:53:13 AM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-19T22:03:04+00:00",
+              "to": "2026-12-20T00:53:11+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-20T06:12:31+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-19T00:53:11.9265264+00:00",
+              "to": "2027-01-19T06:12:31.6727321+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/19/2027 12:53:13 AM (UTC).",
+              "to": "This reward must be redeemed by 1/19/2027 6:12:33 AM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-20T00:53:11+00:00",
+              "to": "2026-12-20T06:12:31+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-20T12:41:16+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-19T06:12:31.6727321+00:00",
+              "to": "2027-01-19T12:41:16.2579798+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/19/2027 6:12:33 AM (UTC).",
+              "to": "This reward must be redeemed by 1/19/2027 12:41:17 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-20T06:12:31+00:00",
+              "to": "2026-12-20T12:41:16+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-20T17:31:32+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-19T12:41:16.2579798+00:00",
+              "to": "2027-01-19T17:31:32.9907876+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/19/2027 12:41:17 PM (UTC).",
+              "to": "This reward must be redeemed by 1/19/2027 5:31:33 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-20T12:41:16+00:00",
+              "to": "2026-12-20T17:31:32+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-20T20:43:26+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-19T17:31:32.9907876+00:00",
+              "to": "2027-01-19T20:43:27.0495261+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/19/2027 5:31:33 PM (UTC).",
+              "to": "This reward must be redeemed by 1/19/2027 8:43:28 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-20T17:31:32+00:00",
+              "to": "2026-12-20T20:43:26+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-20T23:58:49+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-19T20:43:27.0495261+00:00",
+              "to": "2027-01-19T23:58:49.2870705+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/19/2027 8:43:28 PM (UTC).",
+              "to": "This reward must be redeemed by 1/19/2027 11:58:50 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-20T20:43:26+00:00",
+              "to": "2026-12-20T23:58:49+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-21T05:24:42+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-19T23:58:49.2870705+00:00",
+              "to": "2027-01-20T05:24:42.874086+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/19/2027 11:58:50 PM (UTC).",
+              "to": "This reward must be redeemed by 1/20/2027 5:24:45 AM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-20T23:58:49+00:00",
+              "to": "2026-12-21T05:24:42+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-21T13:30:14+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-20T05:24:42.874086+00:00",
+              "to": "2027-01-20T13:30:14.8261825+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/20/2027 5:24:45 AM (UTC).",
+              "to": "This reward must be redeemed by 1/20/2027 1:30:16 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-21T05:24:42+00:00",
+              "to": "2026-12-21T13:30:14+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-21T21:50:24+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-20T13:30:14.8261825+00:00",
+              "to": "2027-01-20T21:50:24.5348466+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/20/2027 1:30:16 PM (UTC).",
+              "to": "This reward must be redeemed by 1/20/2027 9:50:25 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-21T13:30:14+00:00",
+              "to": "2026-12-21T21:50:24+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-22T02:58:11+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-20T21:50:24.5348466+00:00",
+              "to": "2027-01-21T02:58:12.0138643+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/20/2027 9:50:25 PM (UTC).",
+              "to": "This reward must be redeemed by 1/21/2027 2:58:13 AM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-21T21:50:24+00:00",
+              "to": "2026-12-22T02:58:11+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-22T10:02:21+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-21T02:58:12.0138643+00:00",
+              "to": "2027-01-21T10:02:21.6650203+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/21/2027 2:58:13 AM (UTC).",
+              "to": "This reward must be redeemed by 1/21/2027 10:02:23 AM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-22T02:58:11+00:00",
+              "to": "2026-12-22T10:02:21+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-22T17:30:59+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-21T10:02:21.6650203+00:00",
+              "to": "2027-01-21T17:30:59.3526631+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/21/2027 10:02:23 AM (UTC).",
+              "to": "This reward must be redeemed by 1/21/2027 5:31:00 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-22T10:02:21+00:00",
+              "to": "2026-12-22T17:30:59+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-22T22:25:57+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-21T17:30:59.3526631+00:00",
+              "to": "2027-01-21T22:25:57.3822018+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/21/2027 5:31:00 PM (UTC).",
+              "to": "This reward must be redeemed by 1/21/2027 10:26:00 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-22T17:30:59+00:00",
+              "to": "2026-12-22T22:25:57+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-23T02:54:03+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-21T22:25:57.3822018+00:00",
+              "to": "2027-01-22T02:54:03.6137877+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/21/2027 10:26:00 PM (UTC).",
+              "to": "This reward must be redeemed by 1/22/2027 2:54:05 AM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-22T22:25:57+00:00",
+              "to": "2026-12-23T02:54:03+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-23T09:51:14+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-22T02:54:03.6137877+00:00",
+              "to": "2027-01-22T09:51:14.2029559+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/22/2027 2:54:05 AM (UTC).",
+              "to": "This reward must be redeemed by 1/22/2027 9:51:16 AM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-23T02:54:03+00:00",
+              "to": "2026-12-23T09:51:14+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-23T16:59:14+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-22T09:51:14.2029559+00:00",
+              "to": "2027-01-22T16:59:14.7822765+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/22/2027 9:51:16 AM (UTC).",
+              "to": "This reward must be redeemed by 1/22/2027 4:59:16 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-23T09:51:14+00:00",
+              "to": "2026-12-23T16:59:14+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-23T21:55:05+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-22T16:59:14.7822765+00:00",
+              "to": "2027-01-22T21:55:05.2572862+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/22/2027 4:59:16 PM (UTC).",
+              "to": "This reward must be redeemed by 1/22/2027 9:55:07 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-23T16:59:14+00:00",
+              "to": "2026-12-23T21:55:05+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-24T02:30:40+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-22T21:55:05.2572862+00:00",
+              "to": "2027-01-23T02:30:41.1602552+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/22/2027 9:55:07 PM (UTC).",
+              "to": "This reward must be redeemed by 1/23/2027 2:30:42 AM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-23T21:55:05+00:00",
+              "to": "2026-12-24T02:30:40+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-24T09:18:28+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-23T02:30:41.1602552+00:00",
+              "to": "2027-01-23T09:18:29.2066477+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/23/2027 2:30:42 AM (UTC).",
+              "to": "This reward must be redeemed by 1/23/2027 9:18:30 AM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-24T02:30:40+00:00",
+              "to": "2026-12-24T09:18:28+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-24T16:39:53+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-23T09:18:29.2066477+00:00",
+              "to": "2027-01-23T16:39:54.0995066+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/23/2027 9:18:30 AM (UTC).",
+              "to": "This reward must be redeemed by 1/23/2027 4:39:56 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-24T09:18:28+00:00",
+              "to": "2026-12-24T16:39:53+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-24T21:42:06+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-23T16:39:54.0995066+00:00",
+              "to": "2027-01-23T21:42:06.6333674+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/23/2027 4:39:56 PM (UTC).",
+              "to": "This reward must be redeemed by 1/23/2027 9:42:08 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-24T16:39:53+00:00",
+              "to": "2026-12-24T21:42:06+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-25T01:56:55+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-23T21:42:06.6333674+00:00",
+              "to": "2027-01-24T01:56:55.8267094+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/23/2027 9:42:08 PM (UTC).",
+              "to": "This reward must be redeemed by 1/24/2027 1:56:58 AM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-24T21:42:06+00:00",
+              "to": "2026-12-25T01:56:55+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-25T08:55:59+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-24T01:56:55.8267094+00:00",
+              "to": "2027-01-24T08:55:59.4862758+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/24/2027 1:56:58 AM (UTC).",
+              "to": "This reward must be redeemed by 1/24/2027 8:56:00 AM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-25T01:56:55+00:00",
+              "to": "2026-12-25T08:55:59+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-25T16:30:41+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-24T08:55:59.4862758+00:00",
+              "to": "2027-01-24T16:30:42.3125633+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/24/2027 8:56:00 AM (UTC).",
+              "to": "This reward must be redeemed by 1/24/2027 4:30:44 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-25T08:55:59+00:00",
+              "to": "2026-12-25T16:30:41+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-25T21:34:59+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-24T16:30:42.3125633+00:00",
+              "to": "2027-01-24T21:34:59.499253+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/24/2027 4:30:44 PM (UTC).",
+              "to": "This reward must be redeemed by 1/24/2027 9:35:00 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-25T16:30:41+00:00",
+              "to": "2026-12-25T21:34:59+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-26T01:45:36+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-24T21:34:59.499253+00:00",
+              "to": "2027-01-25T01:45:36.9530311+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/24/2027 9:35:00 PM (UTC).",
+              "to": "This reward must be redeemed by 1/25/2027 1:45:38 AM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-25T21:34:59+00:00",
+              "to": "2026-12-26T01:45:36+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-26T07:52:34+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-25T01:45:36.9530311+00:00",
+              "to": "2027-01-25T07:52:34.4954686+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/25/2027 1:45:38 AM (UTC).",
+              "to": "This reward must be redeemed by 1/25/2027 7:52:36 AM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-26T01:45:36+00:00",
+              "to": "2026-12-26T07:52:34+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-26T14:40:54+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-25T07:52:34.4954686+00:00",
+              "to": "2027-01-25T14:40:55.192566+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/25/2027 7:52:36 AM (UTC).",
+              "to": "This reward must be redeemed by 1/25/2027 2:40:56 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-26T07:52:34+00:00",
+              "to": "2026-12-26T14:40:54+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-26T19:09:22+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-25T14:40:55.192566+00:00",
+              "to": "2027-01-25T19:09:22.6871239+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/25/2027 2:40:56 PM (UTC).",
+              "to": "This reward must be redeemed by 1/25/2027 7:09:25 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-26T14:40:54+00:00",
+              "to": "2026-12-26T19:09:22+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-26T22:53:14+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-25T19:09:22.6871239+00:00",
+              "to": "2027-01-25T22:53:15.0522058+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/25/2027 7:09:25 PM (UTC).",
+              "to": "This reward must be redeemed by 1/25/2027 10:53:16 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-26T19:09:22+00:00",
+              "to": "2026-12-26T22:53:14+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-27T02:29:58+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-25T22:53:15.0522058+00:00",
+              "to": "2027-01-26T02:29:58.5933024+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/25/2027 10:53:16 PM (UTC).",
+              "to": "This reward must be redeemed by 1/26/2027 2:30:00 AM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-26T22:53:14+00:00",
+              "to": "2026-12-27T02:29:58+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-27T09:24:50+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-26T02:29:58.5933024+00:00",
+              "to": "2027-01-26T09:24:50.2178648+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/26/2027 2:30:00 AM (UTC).",
+              "to": "This reward must be redeemed by 1/26/2027 9:24:51 AM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-27T02:29:58+00:00",
+              "to": "2026-12-27T09:24:50+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-27T16:36:56+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-26T09:24:50.2178648+00:00",
+              "to": "2027-01-26T16:36:56.8359357+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/26/2027 9:24:51 AM (UTC).",
+              "to": "This reward must be redeemed by 1/26/2027 4:36:58 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-27T09:24:50+00:00",
+              "to": "2026-12-27T16:36:56+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-27T21:01:26+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-26T16:36:56.8359357+00:00",
+              "to": "2027-01-26T21:01:26.8762628+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/26/2027 4:36:58 PM (UTC).",
+              "to": "This reward must be redeemed by 1/26/2027 9:01:28 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-27T16:36:56+00:00",
+              "to": "2026-12-27T21:01:26+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-28T00:58:21+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-26T21:01:26.8762628+00:00",
+              "to": "2027-01-27T00:58:21.8590262+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/26/2027 9:01:28 PM (UTC).",
+              "to": "This reward must be redeemed by 1/27/2027 12:58:24 AM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-27T21:01:26+00:00",
+              "to": "2026-12-28T00:58:21+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-28T07:59:59+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-27T00:58:21.8590262+00:00",
+              "to": "2027-01-27T07:59:59.7180067+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/27/2027 12:58:24 AM (UTC).",
+              "to": "This reward must be redeemed by 1/27/2027 8:00:03 AM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-28T00:58:21+00:00",
+              "to": "2026-12-28T07:59:59+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-28T18:56:14+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-27T07:59:59.7180067+00:00",
+              "to": "2027-01-27T18:56:14.9293707+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/27/2027 8:00:03 AM (UTC).",
+              "to": "This reward must be redeemed by 1/27/2027 6:56:16 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-28T07:59:59+00:00",
+              "to": "2026-12-28T18:56:14+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-29T02:20:58+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-27T18:56:14.9293707+00:00",
+              "to": "2027-01-28T02:20:59.3036864+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/27/2027 6:56:16 PM (UTC).",
+              "to": "This reward must be redeemed by 1/28/2027 2:21:02 AM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-28T18:56:14+00:00",
+              "to": "2026-12-29T02:20:58+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-29T09:50:12+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-28T02:20:59.3036864+00:00",
+              "to": "2027-01-28T09:50:12.8741819+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/28/2027 2:21:02 AM (UTC).",
+              "to": "This reward must be redeemed by 1/28/2027 9:50:15 AM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-29T02:20:58+00:00",
+              "to": "2026-12-29T09:50:12+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-29T17:38:44+00:00",
+          "changes": [
+            {
+              "field": "ExpireTime",
+              "from": "2027-01-28T09:50:12.8741819+00:00",
+              "to": "2027-01-28T17:38:45.1483079+00:00"
+            },
+            {
+              "field": "RewardUseByText",
+              "from": "This reward must be redeemed by 1/28/2027 9:50:15 AM (UTC).",
+              "to": "This reward must be redeemed by 1/28/2027 5:38:47 PM (UTC)."
+            },
+            {
+              "field": "RewardTermsExtractedAt",
+              "from": "2026-12-29T09:50:12+00:00",
+              "to": "2026-12-29T17:38:44+00:00"
+            }
+          ]
+        },
+        {
+          "observed_at": "2026-12-29T22:53:39+00:00",
+          "note": "Reward disappeared from the live myVIP feed."
+        }
+      ],
+      "PulledAt": "2026-12-29T22:53:39+00:00",
+      "LastObservedAt": "2026-12-29T17:38:44+00:00"
     },
     {
       "AwardID": 11476,
